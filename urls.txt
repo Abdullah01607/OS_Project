@@ -1,0 +1,11 @@
+# One URL per line. Lines starting with # are ignored.
+https://example.com
+https://www.gnu.org/
+https://www.kernel.org/
+https://en.wikipedia.org/wiki/Operating_system
+https://en.wikipedia.org/wiki/Fork_(system_call)
+https://www.rfc-editor.org/rfc/rfc2616.txt
+https://www.gutenberg.org/files/1342/1342-0.txt
+# The next two fail on purpose, to show error handling.
+https://www.gnu.org/this-page-does-not-exist
+https://no-such-site.invalid
